@@ -1,6 +1,6 @@
 # Hi, I'm Jacob Schneider 
 
-**Tier 3 Engineer at a managed service provider** · Cloud, AI & automation, identity, and security.
+**Tier 3 Engineer, currently at Sierra Experts** · Cloud, AI & automation, identity, and security.
 
 I support Microsoft Azure, Microsoft 365, and hybrid identity across a multi-tenant client base of about 1,000 managed devices. I recently completed a Microsoft 365 Commercial-to-GCC migration for a CMMC Level 2 client, owning the identity workstream through cutover: 175 users moved to a new sync server with zero duplicate accounts. Outside the MSP I build and run a production **AI voice agent** on self-hosted infrastructure.
 
