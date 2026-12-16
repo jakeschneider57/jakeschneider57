@@ -6,7 +6,7 @@ I support Microsoft Azure, Microsoft 365, and hybrid identity across a multi-ten
 
 I write up my work the way I'd want to find it during an incident: what broke, how I proved why, what I changed, and what I'd do again. Client details are always removed.
 
-📍 Greater Pittsburgh, PA · open to remote · [LinkedIn](https://www.linkedin.com/in/jake-schneider57/)
+📍 Greater Pittsburgh, PA · [LinkedIn](https://www.linkedin.com/in/jake-schneider57/)
 
 ---
 
