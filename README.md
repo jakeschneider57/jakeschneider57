@@ -1,4 +1,4 @@
-# Hi, I'm Jacob Schneider 👋
+# Hi, I'm Jacob Schneider 
 
 **Tier 3 Engineer at a managed service provider** · Cloud, AI & automation, identity, and security.
 
@@ -10,7 +10,7 @@ I write up my work the way I'd want to find it during an incident: what broke, h
 
 ---
 
-## 📂 Portfolio
+##  Portfolio
 
 ### Projects
 | Repo | What it shows |
@@ -30,7 +30,7 @@ I write up my work the way I'd want to find it during an incident: what broke, h
 
 ---
 
-## 🧰 Skills
+##  Skills
 
 **Cloud & DevOps**
 Azure (VMs, NSGs, Network Watcher, RBAC, Policy, CLI) · Azure Functions (Python) · Power Automate · Azure DevOps · Docker Compose · Linux (Ubuntu) · Nginx · PostgreSQL
@@ -52,7 +52,7 @@ PowerShell (5.1 back to 2.0 compatibility; AD, Exchange, Graph; RMM-safe) · Pyt
 
 ---
 
-## 🎓 Education & Certifications
+##  Education & Certifications
 
 - **B.S., Cybersecurity Analytics and Operations**, The Pennsylvania State University (2024)
 - CompTIA Security+
