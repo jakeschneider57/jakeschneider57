@@ -2,7 +2,7 @@
 
 **Tier 3 Engineer at a managed service provider** · Cloud, AI & automation, identity, and security.
 
-I support Microsoft Azure, Microsoft 365, and hybrid identity across a multi-tenant client base of about 1,000 managed devices. I'm currently Technical Lead on a Microsoft 365 Commercial-to-GCC migration for a CMMC Level 2 client. Outside the MSP I build and run a production **AI voice agent** on self-hosted infrastructure.
+I support Microsoft Azure, Microsoft 365, and hybrid identity across a multi-tenant client base of about 1,000 managed devices. I recently completed a Microsoft 365 Commercial-to-GCC migration for a CMMC Level 2 client, owning the identity workstream through cutover: 175 users moved to a new sync server with zero duplicate accounts. Outside the MSP I build and run a production **AI voice agent** on self-hosted infrastructure.
 
 I write up my work the way I'd want to find it during an incident: what broke, how I proved why, what I changed, and what I'd do again. Client details are always removed.
 
@@ -21,6 +21,7 @@ I write up my work the way I'd want to find it during an incident: what broke, h
 ### Casebooks (real engagements, anonymized)
 | Repo | Focus |
 |---|---|
+| [**m365-gcc-cmmc-migration**](https://github.com/jakeschneider57/m365-gcc-cmmc-migration) | Completed Commercial → GCC tenant migration for a CMMC Level 2 client: discovery, Conditional Access review, AD hardening, Entra Connect move, and cutover weekend |
 | [**security-incident-response-casebook**](https://github.com/jakeschneider57/security-incident-response-casebook) | Azure DC password spray, ransomware response, DC threat hunting, Defender for Endpoint rollout, vulnerability remediation at scale, email security |
 | [**endpoint-security-operations**](https://github.com/jakeschneider57/endpoint-security-operations) | TLS hardening, application control for AI tooling, alert triage, legacy RMM agent removal, Windows 11 STIG |
 | [**m365-identity-migration-playbooks**](https://github.com/jakeschneider57/m365-identity-migration-playbooks) | Entra Cloud Sync merges, hard-match fixes, domain cutovers, Exchange → EXO and M365 → Google Workspace planning, GDAP, guest access |
